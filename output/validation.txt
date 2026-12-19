@@ -1,0 +1,22 @@
+test_screen (test_credit.CreditTests.test_screen) ... ok
+test_base (test_model.ModelTests.test_base) ... ok
+test_capex (test_model.ModelTests.test_capex) ... ok
+test_funding (test_model.ModelTests.test_funding) ... ok
+test_grid (test_model.ModelTests.test_grid) ... ok
+test_simulation (test_model.ModelTests.test_simulation) ... ok
+test_cash_timing (test_model.ResearchTests.test_cash_timing) ... ok
+test_joint_stress (test_model.ResearchTests.test_joint_stress) ... ok
+test_reverse (test_model.ResearchTests.test_reverse) ... ok
+test_sec_selection (test_model.ResearchTests.test_sec_selection) ... ok
+test_tranches (test_model.ResearchTests.test_tranches) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 0.331s
+
+OK
+Base: 534 formulas, 111 checks passed
+Downside: 534 formulas, 103 checks passed
+Upside: 534 formulas, 103 checks passed
+Independent LibreOffice recalculation
+Base: 534 formulas, 111 checks passed
+729 dashboard states passed.
